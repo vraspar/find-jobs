@@ -9,7 +9,7 @@ Find jobs that fit the user, check each one, and find the person who owns the ro
 
 ## Before you search
 
-**The user.** Inside a career-ops folder (it has `cv.md`, `config/profile.yml` and `data/pipeline.md`), read `cv.md` and `config/profile.yml`, and ask nothing they already answer. Otherwise read the resume the user names. If there is none, use what you know about them. If that is not enough, ask for their role, place (or remote) and level.
+**The user.** Inside a career-ops folder (it has `cv.md`, `config/profile.yml` and `data/pipeline.md`), read `cv.md` and `config/profile.yml`, and ask nothing they already answer. Otherwise use the resume the user attached or named. Do not search their files for one. If there is none, use what you know about them. If that is not enough, ask for their role, level, and where they want to work: a city, remote, or both.
 
 Keep the resume on this machine. Send only search terms to any service. Do not hand any of this work to a Tenjin subagent, and give any other subagent only search terms and job links.
 
@@ -19,7 +19,7 @@ Keep the resume on this machine. Send only search terms to any service. Do not h
 
 ## The search
 
-`references/sources.md` has the exact queries and URLs for every step. Aim for about 10 minutes for the free searches; Tenjin's searches come on top, so never cut step 2 short to make room for them. Tell the user in one line what you found after each step. Keep only jobs that fit the user's role, level and place. Look for X posts from the last 7 days, and prefer jobs posted in the last 14 days; keep an older job if it is still open, with a warning.
+`references/sources.md` has the exact queries and URLs for every step. Aim for about 10 minutes for the free searches; Tenjin's searches come on top, so never cut step 2 short to make room for them. Tell the user in one line what you found after each step. Keep only jobs that fit the user's role and level, and search only where they want to work: a city, remote, or both. Look for X posts from the last 7 days, and prefer jobs posted in the last 14 days; keep an older job if it is still open, with a warning.
 
 1. **Free searches, in every run:**
    - X hiring posts, with web search.
@@ -47,7 +47,7 @@ List every job that passed step 4, best first. For each job:
 
 Then list the jobs you dropped in step 4 and why.
 
-**Save it.** On its own, write the report to `find-jobs/<YYYY-MM-DD>.md` in the current folder, so the next run skips these jobs. If that file exists, add this run to the end of it. In career-ops, add each job that passed to `data/pipeline.md` under `## Pending` (add the heading if it is missing), one line each, and change no other career-ops file:
+**Save it.** On its own, write the report to a `find-jobs` folder inside the current folder, as `<YYYY-MM-DD>.md`, so the next run skips these jobs. If that file exists, add this run to the end of it. In career-ops, add each job that passed to `data/pipeline.md` under `## Pending` (add the heading if it is missing), one line each, and change no other career-ops file:
 
 ```
 - [ ] <job URL> | <Company> | <Role> | <Location> | note: write to <name, role>[, not confirmed] (<source link>)
